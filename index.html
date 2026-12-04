@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Вячеслав — веб-разработка</title>
+  <meta name="description" content="Одностраничные сайты и Telegram-боты. Чистый код, аккуратный дизайн, адаптив." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="header">
+    <a href="#top" class="logo">Вячеслав</a>
+
+    <nav class="nav" id="nav">
+      <a href="#services">Услуги</a>
+      <a href="#skills">Навыки</a>
+      <a href="#works">Работы</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+
+    <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__band"></div>
+      <div class="hero__inner container">
+        <img class="avatar" src="photo.jpg" alt="Вячеслав" />
+        <h1><span>Веб-разработка</span><b>Портфолио</b></h1>
+        <p class="lead">
+          Создаю одностраничные сайты и Telegram-ботов.
+          Чистый код, аккуратный дизайн и адаптив под любые устройства.
+        </p>
+        <a class="link-line" href="#works">Смотреть работы</a>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="container">
+        <p class="label">Услуги</p>
+        <h2 class="title"><span>Что я</span> <b>делаю</b></h2>
+
+        <div class="services">
+          <article class="svc reveal">
+            <span class="svc__num">01</span>
+            <div>
+              <h3>Сайты-визитки и лендинги</h3>
+              <p>Одностраничный сайт на HTML, CSS и JavaScript: адаптив, анимации, форма заявки.</p>
+            </div>
+          </article>
+
+          <article class="svc reveal">
+            <span class="svc__num">02</span>
+            <div>
+              <h3>Telegram-боты</h3>
+              <p>Бот на Python и aiogram: меню, приём заявок, ответы на вопросы, уведомления.</p>
+            </div>
+          </article>
+
+          <article class="svc reveal">
+            <span class="svc__num">03</span>
+            <div>
+              <h3>Вёрстка по макету</h3>
+              <p>Превращаю макет или картинку в рабочий адаптивный сайт — точно и аккуратно.</p>
+            </div>
+          </article>
+
+          <article class="svc reveal">
+            <span class="svc__num">04</span>
+            <div>
+              <h3>Доработка сайта</h3>
+              <p>Поправлю вёрстку, адаптив, кнопки и тексты. Разберусь в чужом коде.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section--beige" id="skills">
+      <div class="container">
+        <p class="label">Навыки</p>
+        <h2 class="title"><span>Мой</span> <b>стек</b></h2>
+
+        <ul class="chips reveal">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>Python</li>
+          <li>aiogram</li>
+          <li>Flask</li>
+          <li>React (базово)</li>
+          <li>SQLite</li>
+          <li>Git</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- WORKS -->
+    <section class="section" id="works">
+      <div class="container">
+        <p class="label">Работы</p>
+        <h2 class="title"><span>Мое</span> <b>портфолио</b></h2>
+
+        <div class="works">
+          <article class="work reveal">
+            <div class="work__thumb work__thumb--1">&lt;/&gt;</div>
+            <h3>Сайт-визитка разработчика</h3>
+            <p>Этот сайт. Минималистичный дизайн, адаптив, анимации при скролле.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JS</li></ul>
+          </article>
+
+          <article class="work reveal">
+            <div class="work__thumb work__thumb--2">@</div>
+            <h3>Telegram-бот для заявок</h3>
+            <p>Принимает заявку, сохраняет в базу и присылает уведомление владельцу.</p>
+            <ul class="tags"><li>Python</li><li>aiogram</li></ul>
+          </article>
+
+          <article class="work reveal">
+            <div class="work__thumb work__thumb--3">#</div>
+            <h3>Вёрстка по макету</h3>
+            <p>Адаптивная страница из готового макета: сетка, типографика, кнопки.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section--beige contact" id="contact">
+      <div class="container">
+        <p class="label">Контакты</p>
+        <h2 class="title"><span>Обсудим</span> <b>задачу</b></h2>
+        <p class="contact__text">
+          Напишите в Telegram — отвечу в течение дня и скажу срок и цену.
+        </p>
+        <a class="contact__link" href="https://t.me/n0_risk_n0_glory" target="_blank" rel="noopener">
+          @n0_risk_n0_glory
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span id="year"></span> Вячеслав</span>
+      <a href="https://t.me/n0_risk_n0_glory" target="_blank" rel="noopener">@n0_risk_n0_glory</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
